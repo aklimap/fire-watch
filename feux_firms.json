@@ -1,23 +1,23 @@
 {
   "source": "FIRMS",
-  "mis_a_jour": "2026-11-30T20:20:46+00:00",
-  "nombre": 141,
+  "mis_a_jour": "2026-11-30T20:40:38+00:00",
+  "nombre": 142,
   "capteurs_interroges": 4,
   "capteurs_total": 4,
   "collecte": "OK",
   "feux": [
     {
-      "lat": 31.66433,
-      "lon": 6.05413,
-      "frp_max": 14.9,
-      "n_pixels": 26,
+      "lat": 31.66421,
+      "lon": 6.05436,
+      "frp_max": 32.5,
+      "n_pixels": 28,
       "statut": "PERMANENT",
       "capteurs": [
         "MODIS_NRT",
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-11-30 1333",
+      "derniere_detection": "2026-11-30 1953",
       "confiance": "NON_EVALUEE",
       "mtg": null
     },
@@ -63,6 +63,21 @@
       "mtg": null
     },
     {
+      "lat": 32.13601,
+      "lon": 6.46786,
+      "frp_max": 12.0,
+      "n_pixels": 7,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "MODIS_NRT",
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-11-30 1953",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
       "lat": 28.07906,
       "lon": 9.78767,
       "frp_max": 9.1,
@@ -88,20 +103,6 @@
       ],
       "derniere_detection": "2026-11-30 1331",
       "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 32.1367,
-      "lon": 6.46813,
-      "frp_max": 6.6,
-      "n_pixels": 6,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-11-30 0217",
-      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
@@ -142,6 +143,19 @@
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-11-30 1238",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 29.03925,
+      "lon": 0.90977,
+      "frp_max": 20.6,
+      "n_pixels": 1,
+      "statut": "NOUVEAU",
+      "capteurs": [
+        "MODIS_NRT"
+      ],
+      "derniere_detection": "2026-11-30 1953",
       "confiance": "MOYENNE",
       "mtg": null
     },
