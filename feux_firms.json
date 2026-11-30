@@ -1,25 +1,11 @@
 {
   "source": "FIRMS",
-  "mis_a_jour": "2026-11-30T02:40:41+00:00",
+  "mis_a_jour": "2026-11-30T03:00:52+00:00",
   "nombre": 50,
   "capteurs_interroges": 4,
   "capteurs_total": 4,
   "collecte": "OK",
   "feux": [
-    {
-      "lat": 31.39711,
-      "lon": 6.93621,
-      "frp_max": 81.8,
-      "n_pixels": 3,
-      "statut": "SUIVI",
-      "capteurs": [
-        "MODIS_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-11-29 1253",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
     {
       "lat": 31.66363,
       "lon": 6.0555,
@@ -129,6 +115,19 @@
       ],
       "derniere_detection": "2026-11-29 1212",
       "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 31.3963,
+      "lon": 6.93443,
+      "frp_max": 7.1,
+      "n_pixels": 2,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-11-29 1253",
+      "confiance": "MOYENNE",
       "mtg": null
     },
     {
