@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:00:56+00:00",
+  "updated": "2026-12-09T16:20:42+00:00",
   "events": [
     {
       "lat": 27.72512,
@@ -180,6 +180,26 @@
       "status": "PERMANENT",
       "confiance": "NON_EVALUEE",
       "mtg": null
+    },
+    {
+      "lat": 35.80544,
+      "lon": -0.24022,
+      "n_pixels": 3,
+      "frp_max": 17.0,
+      "frp_sum": 23.0,
+      "sensors": [
+        "MODIS_NRT",
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "last_acq": "2026-12-09 1522",
+      "status": "SUIVI",
+      "mtg": {
+        "n_trames": 2,
+        "duree_min": 20,
+        "statut": "CONFIRME"
+      },
+      "confiance": "HAUTE"
     },
     {
       "lat": 32.1363,
@@ -421,6 +441,21 @@
       "mtg": null
     },
     {
+      "lat": 35.13519,
+      "lon": -0.69876,
+      "n_pixels": 2,
+      "frp_max": 6.6,
+      "frp_sum": 8.7,
+      "sensors": [
+        "MODIS_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "last_acq": "2026-12-09 1522",
+      "status": "SUIVI",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
       "lat": 36.87719,
       "lon": 6.94562,
       "n_pixels": 3,
@@ -596,25 +631,6 @@
       "status": "SUIVI",
       "confiance": "MOYENNE",
       "mtg": null
-    },
-    {
-      "lat": 35.80608,
-      "lon": -0.24043,
-      "n_pixels": 2,
-      "frp_max": 4.9,
-      "frp_sum": 5.9,
-      "sensors": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "last_acq": "2026-12-09 1225",
-      "status": "SUIVI",
-      "mtg": {
-        "n_trames": 2,
-        "duree_min": 20,
-        "statut": "CONFIRME"
-      },
-      "confiance": "HAUTE"
     },
     {
       "lat": 36.68188,
@@ -1435,20 +1451,6 @@
         "VIIRS_NOAA21_NRT"
       ],
       "last_acq": "2026-12-09 0147",
-      "status": "SUIVI",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 35.13846,
-      "lon": -0.69878,
-      "n_pixels": 1,
-      "frp_max": 2.0,
-      "frp_sum": 2.0,
-      "sensors": [
-        "VIIRS_NOAA21_NRT"
-      ],
-      "last_acq": "2026-12-09 1308",
       "status": "SUIVI",
       "confiance": "MOYENNE",
       "mtg": null

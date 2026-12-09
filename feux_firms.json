@@ -1,6 +1,6 @@
 {
   "source": "FIRMS",
-  "mis_a_jour": "2026-12-09T16:00:56+00:00",
+  "mis_a_jour": "2026-12-09T16:20:42+00:00",
   "nombre": 142,
   "capteurs_interroges": 4,
   "capteurs_total": 4,
@@ -173,6 +173,25 @@
       "derniere_detection": "2026-12-09 1305",
       "confiance": "NON_EVALUEE",
       "mtg": null
+    },
+    {
+      "lat": 35.80544,
+      "lon": -0.24022,
+      "frp_max": 17.0,
+      "n_pixels": 3,
+      "statut": "SUIVI",
+      "capteurs": [
+        "MODIS_NRT",
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-09 1522",
+      "confiance": "HAUTE",
+      "mtg": {
+        "n_trames": 2,
+        "duree_min": 20,
+        "statut": "CONFIRME"
+      }
     },
     {
       "lat": 32.1363,
@@ -398,6 +417,20 @@
       "mtg": null
     },
     {
+      "lat": 35.13519,
+      "lon": -0.69876,
+      "frp_max": 6.6,
+      "n_pixels": 2,
+      "statut": "SUIVI",
+      "capteurs": [
+        "MODIS_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-09 1522",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
       "lat": 36.87719,
       "lon": 6.94562,
       "frp_max": 2.9,
@@ -561,24 +594,6 @@
       "derniere_detection": "2026-12-09 0149",
       "confiance": "MOYENNE",
       "mtg": null
-    },
-    {
-      "lat": 35.80608,
-      "lon": -0.24043,
-      "frp_max": 4.9,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-09 1225",
-      "confiance": "HAUTE",
-      "mtg": {
-        "n_trames": 2,
-        "duree_min": 20,
-        "statut": "CONFIRME"
-      }
     },
     {
       "lat": 36.68188,
@@ -1345,19 +1360,6 @@
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-09 0147",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 35.13846,
-      "lon": -0.69878,
-      "frp_max": 2.0,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-09 1308",
       "confiance": "MOYENNE",
       "mtg": null
     },
