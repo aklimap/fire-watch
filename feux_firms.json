@@ -1,7 +1,7 @@
 {
   "source": "FIRMS",
-  "mis_a_jour": "2026-12-10T15:20:36+00:00",
-  "nombre": 158,
+  "mis_a_jour": "2026-12-10T15:40:40+00:00",
+  "nombre": 157,
   "capteurs_interroges": 4,
   "capteurs_total": 4,
   "collecte": "OK",
@@ -20,25 +20,6 @@
       "derniere_detection": "2026-12-10 1204",
       "confiance": "MOYENNE",
       "mtg": null
-    },
-    {
-      "lat": 35.80886,
-      "lon": -0.23755,
-      "frp_max": 17.0,
-      "n_pixels": 5,
-      "statut": "SUIVI",
-      "capteurs": [
-        "MODIS_NRT",
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-10 1522",
-      "confiance": "HAUTE",
-      "mtg": {
-        "n_trames": 18,
-        "duree_min": 1160,
-        "statut": "CONFIRME"
-      }
     },
     {
       "lat": 31.05596,
@@ -82,6 +63,24 @@
       "derniere_detection": "2026-12-10 1248",
       "confiance": "MOYENNE",
       "mtg": null
+    },
+    {
+      "lat": 35.81004,
+      "lon": -0.23699,
+      "frp_max": 13.2,
+      "n_pixels": 4,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-10 0225",
+      "confiance": "HAUTE",
+      "mtg": {
+        "n_trames": 18,
+        "duree_min": 1160,
+        "statut": "CONFIRME"
+      }
     },
     {
       "lat": 31.18897,
@@ -580,19 +579,6 @@
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-10 0130",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 35.13192,
-      "lon": -0.69874,
-      "frp_max": 6.6,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "MODIS_NRT"
-      ],
-      "derniere_detection": "2026-12-09 1522",
       "confiance": "MOYENNE",
       "mtg": null
     },
