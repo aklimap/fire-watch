@@ -1,16 +1,16 @@
 {
   "source": "FIRMS",
-  "mis_a_jour": "2026-12-14T01:20:37+00:00",
-  "nombre": 142,
+  "mis_a_jour": "2026-12-14T01:40:40+00:00",
+  "nombre": 95,
   "capteurs_interroges": 4,
   "capteurs_total": 4,
   "collecte": "OK",
   "feux": [
     {
-      "lat": 31.66341,
-      "lon": 6.05459,
+      "lat": 31.66277,
+      "lon": 6.05418,
       "frp_max": 32.0,
-      "n_pixels": 16,
+      "n_pixels": 11,
       "statut": "PERMANENT",
       "capteurs": [
         "MODIS_NRT",
@@ -22,52 +22,38 @@
       "mtg": null
     },
     {
-      "lat": 31.055,
-      "lon": 8.03423,
+      "lat": 31.05487,
+      "lon": 8.03455,
       "frp_max": 15.6,
-      "n_pixels": 9,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1250",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 31.36117,
-      "lon": 6.05047,
-      "frp_max": 14.1,
-      "n_pixels": 9,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1250",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 27.72364,
-      "lon": 9.87792,
-      "frp_max": 20.8,
-      "n_pixels": 5,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1149",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.63512,
-      "lon": 9.78393,
-      "frp_max": 10.8,
       "n_pixels": 7,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1250",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 31.36065,
+      "lon": 6.05065,
+      "frp_max": 14.1,
+      "n_pixels": 7,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1250",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 28.63351,
+      "lon": 9.78423,
+      "frp_max": 10.8,
+      "n_pixels": 4,
       "statut": "SUIVI",
       "capteurs": [
         "MODIS_NRT",
@@ -79,13 +65,25 @@
       "mtg": null
     },
     {
-      "lat": 32.13508,
-      "lon": 6.46914,
-      "frp_max": 10.2,
-      "n_pixels": 4,
+      "lat": 27.72711,
+      "lon": 9.87801,
+      "frp_max": 20.8,
+      "n_pixels": 1,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1149",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 32.13492,
+      "lon": 6.46942,
+      "frp_max": 9.4,
+      "n_pixels": 3,
       "statut": "PERMANENT",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
@@ -93,38 +91,10 @@
       "mtg": null
     },
     {
-      "lat": 29.69553,
-      "lon": 6.70604,
-      "frp_max": 3.8,
-      "n_pixels": 15,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1248",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 31.09045,
-      "lon": 7.82878,
-      "frp_max": 6.2,
-      "n_pixels": 4,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1250",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 27.74473,
+      "lat": 27.74459,
       "lon": 9.91867,
       "frp_max": 8.1,
-      "n_pixels": 4,
+      "n_pixels": 3,
       "statut": "SUIVI",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
@@ -135,83 +105,56 @@
       "mtg": null
     },
     {
-      "lat": 31.7889,
-      "lon": 6.0668,
+      "lat": 31.78873,
+      "lon": 6.06687,
       "frp_max": 4.5,
-      "n_pixels": 7,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1250",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 35.34867,
-      "lon": 5.76152,
-      "frp_max": 4.5,
-      "n_pixels": 6,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1250",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 28.08063,
-      "lon": 9.78783,
-      "frp_max": 7.4,
-      "n_pixels": 3,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1248",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 28.52751,
-      "lon": 9.12172,
-      "frp_max": 6.3,
-      "n_pixels": 3,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1149",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 32.27709,
-      "lon": 3.98694,
-      "frp_max": 6.2,
       "n_pixels": 5,
       "statut": "PERMANENT",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 1151",
+      "derniere_detection": "2026-12-13 1250",
       "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
-      "lat": 28.44964,
-      "lon": 9.13713,
-      "frp_max": 9.1,
-      "n_pixels": 2,
+      "lat": 31.09001,
+      "lon": 7.82894,
+      "frp_max": 6.2,
+      "n_pixels": 3,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1250",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 35.34854,
+      "lon": 5.76186,
+      "frp_max": 4.5,
+      "n_pixels": 4,
       "statut": "PERMANENT",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1250",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 29.69584,
+      "lon": 6.70722,
+      "frp_max": 3.8,
+      "n_pixels": 7,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 1248",
       "confiance": "NON_EVALUEE",
@@ -231,17 +174,30 @@
       "mtg": null
     },
     {
-      "lat": 29.67018,
-      "lon": 6.72603,
-      "frp_max": 5.4,
-      "n_pixels": 4,
-      "statut": "SUIVI",
+      "lat": 28.08064,
+      "lon": 9.78816,
+      "frp_max": 7.4,
+      "n_pixels": 2,
+      "statut": "PERMANENT",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 1331",
-      "confiance": "MOYENNE",
+      "derniere_detection": "2026-12-13 1248",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 32.27692,
+      "lon": 3.98646,
+      "frp_max": 6.2,
+      "n_pixels": 3,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1151",
+      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
@@ -258,58 +214,30 @@
       "mtg": null
     },
     {
-      "lat": 31.5875,
-      "lon": 5.9556,
+      "lat": 29.67047,
+      "lon": 6.72617,
+      "frp_max": 5.4,
+      "n_pixels": 3,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1331",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 31.58567,
+      "lon": 5.95473,
       "frp_max": 5.0,
-      "n_pixels": 6,
+      "n_pixels": 3,
       "statut": "PERMANENT",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 1250",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 30.89619,
-      "lon": 5.58507,
-      "frp_max": 3.9,
-      "n_pixels": 4,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1250",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 27.73605,
-      "lon": 9.17985,
-      "frp_max": 3.2,
-      "n_pixels": 5,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1248",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 28.68383,
-      "lon": 7.19505,
-      "frp_max": 3.3,
-      "n_pixels": 4,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1248",
       "confiance": "NON_EVALUEE",
       "mtg": null
     },
@@ -324,34 +252,6 @@
       ],
       "derniere_detection": "2026-12-13 1151",
       "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 30.3746,
-      "lon": 7.01143,
-      "frp_max": 3.8,
-      "n_pixels": 3,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1151",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 32.55599,
-      "lon": 3.16762,
-      "frp_max": 5.2,
-      "n_pixels": 4,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1151",
-      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
@@ -383,127 +283,56 @@
       "mtg": null
     },
     {
-      "lat": 31.18827,
-      "lon": 6.78876,
-      "frp_max": 3.1,
-      "n_pixels": 4,
-      "statut": "SUIVI",
+      "lat": 28.44913,
+      "lon": 9.13735,
+      "frp_max": 9.1,
+      "n_pixels": 1,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1248",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 28.68329,
+      "lon": 7.19509,
+      "frp_max": 3.3,
+      "n_pixels": 3,
+      "statut": "PERMANENT",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 1151",
-      "confiance": "MOYENNE",
+      "derniere_detection": "2026-12-13 1248",
+      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
-      "lat": 31.40428,
-      "lon": 5.97501,
-      "frp_max": 3.5,
-      "n_pixels": 6,
-      "statut": "SUIVI",
+      "lat": 30.89597,
+      "lon": 5.58491,
+      "frp_max": 2.9,
+      "n_pixels": 3,
+      "statut": "PERMANENT",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 1250",
-      "confiance": "MOYENNE",
+      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
-      "lat": 28.43004,
-      "lon": 7.51456,
-      "frp_max": 3.0,
-      "n_pixels": 4,
+      "lat": 31.18806,
+      "lon": 6.7894,
+      "frp_max": 3.1,
+      "n_pixels": 3,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1248",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.91324,
-      "lon": 9.74704,
-      "frp_max": 5.1,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1248",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 29.26793,
-      "lon": 6.49127,
-      "frp_max": 2.6,
-      "n_pixels": 4,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.31876,
-      "lon": 11.8046,
-      "frp_max": 4.5,
-      "n_pixels": 2,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 1151",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 31.79807,
-      "lon": 6.06094,
-      "frp_max": 3.5,
-      "n_pixels": 3,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 31.64564,
-      "lon": 5.9941,
-      "frp_max": 2.9,
-      "n_pixels": 4,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 36.17809,
-      "lon": 3.74775,
-      "frp_max": 2.8,
-      "n_pixels": 3,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -521,6 +350,46 @@
       "mtg": null
     },
     {
+      "lat": 32.55564,
+      "lon": 3.16757,
+      "frp_max": 5.2,
+      "n_pixels": 2,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1151",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 31.40344,
+      "lon": 5.97637,
+      "frp_max": 3.5,
+      "n_pixels": 4,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1250",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 29.26775,
+      "lon": 6.49143,
+      "frp_max": 2.6,
+      "n_pixels": 3,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
       "lat": 34.33593,
       "lon": -5.71667,
       "frp_max": 6.6,
@@ -534,24 +403,50 @@
       "mtg": null
     },
     {
-      "lat": 30.38927,
-      "lon": 7.90651,
-      "frp_max": 2.2,
-      "n_pixels": 4,
-      "statut": "PERMANENT",
+      "lat": 28.42947,
+      "lon": 7.51526,
+      "frp_max": 3.0,
+      "n_pixels": 3,
+      "statut": "SUIVI",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0213",
+      "derniere_detection": "2026-12-13 1248",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 30.37405,
+      "lon": 7.01172,
+      "frp_max": 3.8,
+      "n_pixels": 2,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1151",
       "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
-      "lat": 27.70229,
-      "lon": 9.17332,
-      "frp_max": 2.7,
-      "n_pixels": 3,
+      "lat": 28.52836,
+      "lon": 9.1215,
+      "frp_max": 5.9,
+      "n_pixels": 1,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1149",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 27.73519,
+      "lon": 9.18064,
+      "frp_max": 3.2,
+      "n_pixels": 2,
       "statut": "PERMANENT",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
@@ -562,27 +457,12 @@
       "mtg": null
     },
     {
-      "lat": 32.93336,
-      "lon": 3.23392,
-      "frp_max": 1.0,
-      "n_pixels": 7,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.47255,
-      "lon": 7.50842,
-      "frp_max": 2.1,
-      "n_pixels": 4,
+      "lat": 31.79738,
+      "lon": 6.06155,
+      "frp_max": 3.5,
+      "n_pixels": 2,
       "statut": "PERMANENT",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
@@ -603,44 +483,30 @@
       "mtg": null
     },
     {
-      "lat": 33.11069,
-      "lon": -8.60352,
-      "frp_max": 1.4,
-      "n_pixels": 4,
+      "lat": 36.17713,
+      "lon": 3.74722,
+      "frp_max": 2.8,
+      "n_pixels": 2,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0312",
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
     {
-      "lat": 36.68231,
-      "lon": 3.12299,
-      "frp_max": 2.0,
-      "n_pixels": 3,
+      "lat": 27.70207,
+      "lon": 9.17442,
+      "frp_max": 2.7,
+      "n_pixels": 2,
       "statut": "PERMANENT",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0213",
+      "derniere_detection": "2026-12-13 1248",
       "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 31.39613,
-      "lon": 6.93646,
-      "frp_max": 2.1,
-      "n_pixels": 3,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
       "mtg": null
     },
     {
@@ -653,33 +519,6 @@
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 1151",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 34.98105,
-      "lon": 5.71556,
-      "frp_max": 1.9,
-      "n_pixels": 3,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 1250",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 31.84739,
-      "lon": 6.05068,
-      "frp_max": 2.9,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -697,45 +536,16 @@
       "mtg": null
     },
     {
-      "lat": 30.97037,
-      "lon": 5.75349,
-      "frp_max": 2.7,
-      "n_pixels": 3,
+      "lat": 31.64498,
+      "lon": 5.99528,
+      "frp_max": 2.9,
+      "n_pixels": 2,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 1250",
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 35.87952,
-      "lon": 4.44685,
-      "frp_max": 2.5,
-      "n_pixels": 2,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 32.74534,
-      "lon": 3.18291,
-      "frp_max": 1.9,
-      "n_pixels": 3,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
@@ -752,6 +562,19 @@
       "mtg": null
     },
     {
+      "lat": 30.38941,
+      "lon": 7.90674,
+      "frp_max": 2.2,
+      "n_pixels": 2,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
       "lat": 32.24103,
       "lon": -6.70527,
       "frp_max": 3.9,
@@ -765,73 +588,30 @@
       "mtg": null
     },
     {
-      "lat": 36.75036,
-      "lon": 3.08148,
-      "frp_max": 1.9,
+      "lat": 30.9693,
+      "lon": 5.75364,
+      "frp_max": 2.7,
       "n_pixels": 2,
       "statut": "SUIVI",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0213",
+      "derniere_detection": "2026-12-13 1250",
       "confiance": "MOYENNE",
       "mtg": null
     },
     {
-      "lat": 32.51451,
-      "lon": 6.70955,
-      "frp_max": 1.6,
-      "n_pixels": 3,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 28.45838,
-      "lon": 7.51872,
-      "frp_max": 2.3,
+      "lat": 36.682,
+      "lon": 3.12357,
+      "frp_max": 2.0,
       "n_pixels": 2,
       "statut": "PERMANENT",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
       "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 31.96138,
-      "lon": 5.21819,
-      "frp_max": 2.6,
-      "n_pixels": 2,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 33.81233,
-      "lon": -7.17131,
-      "frp_max": 1.7,
-      "n_pixels": 3,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0312",
-      "confiance": "MOYENNE",
       "mtg": null
     },
     {
@@ -861,20 +641,6 @@
       "mtg": null
     },
     {
-      "lat": 33.12709,
-      "lon": 3.31807,
-      "frp_max": 1.4,
-      "n_pixels": 3,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
       "lat": 35.95088,
       "lon": 10.03193,
       "frp_max": 3.4,
@@ -888,31 +654,42 @@
       "mtg": null
     },
     {
-      "lat": 31.67719,
-      "lon": 6.24394,
-      "frp_max": 1.1,
-      "n_pixels": 3,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.60023,
-      "lon": 7.25851,
-      "frp_max": 1.4,
-      "n_pixels": 3,
+      "lat": 32.51382,
+      "lon": 6.70944,
+      "frp_max": 1.6,
+      "n_pixels": 2,
       "statut": "PERMANENT",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
       "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 32.74399,
+      "lon": 3.18367,
+      "frp_max": 1.9,
+      "n_pixels": 2,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 32.93179,
+      "lon": 3.23478,
+      "frp_max": 1.0,
+      "n_pixels": 3,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "MOYENNE",
       "mtg": null
     },
     {
@@ -929,17 +706,29 @@
       "mtg": null
     },
     {
-      "lat": 33.14094,
-      "lon": 3.36537,
-      "frp_max": 1.1,
-      "n_pixels": 3,
+      "lat": 31.84618,
+      "lon": 6.05167,
+      "frp_max": 2.9,
+      "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 31.31845,
+      "lon": 11.8058,
+      "frp_max": 2.9,
+      "n_pixels": 1,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1151",
+      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
@@ -952,32 +741,6 @@
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 36.12779,
-      "lon": 1.24162,
-      "frp_max": 1.6,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0130",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.73519,
-      "lon": 9.1512,
-      "frp_max": 1.4,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -995,31 +758,56 @@
       "mtg": null
     },
     {
-      "lat": 32.40292,
-      "lon": 4.00613,
-      "frp_max": 1.6,
+      "lat": 33.11071,
+      "lon": -8.60228,
+      "frp_max": 1.4,
+      "n_pixels": 2,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0312",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 28.91329,
+      "lon": 9.74834,
+      "frp_max": 2.6,
+      "n_pixels": 1,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA20_NRT"
+      ],
+      "derniere_detection": "2026-12-13 1248",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 31.96103,
+      "lon": 5.21878,
+      "frp_max": 2.6,
+      "n_pixels": 1,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 33.81101,
+      "lon": -7.17014,
+      "frp_max": 1.7,
       "n_pixels": 2,
       "statut": "SUIVI",
       "capteurs": [
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0213",
+      "derniere_detection": "2026-12-13 0312",
       "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 32.44413,
-      "lon": 6.62837,
-      "frp_max": 1.5,
-      "n_pixels": 2,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
@@ -1036,6 +824,19 @@
       "mtg": null
     },
     {
+      "lat": 35.88055,
+      "lon": 4.44726,
+      "frp_max": 2.5,
+      "n_pixels": 1,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
       "lat": 34.41235,
       "lon": -5.64136,
       "frp_max": 2.5,
@@ -1045,48 +846,6 @@
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 1333",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 35.45867,
-      "lon": -0.3965,
-      "frp_max": 1.4,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 35.81414,
-      "lon": -0.27065,
-      "frp_max": 1.6,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 30.87521,
-      "lon": 5.64495,
-      "frp_max": 1.3,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
-        "VIIRS_NOAA21_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -1105,52 +864,25 @@
       "mtg": null
     },
     {
-      "lat": 27.6733,
-      "lon": 9.87127,
-      "frp_max": 2.2,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.5233,
-      "lon": 9.16642,
-      "frp_max": 2.2,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.95625,
-      "lon": 11.14451,
-      "frp_max": 2.1,
-      "n_pixels": 1,
+      "lat": 28.59999,
+      "lon": 7.25957,
+      "frp_max": 1.4,
+      "n_pixels": 2,
       "statut": "PERMANENT",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0132",
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
-      "lat": 32.35754,
-      "lon": 6.97661,
-      "frp_max": 1.3,
-      "n_pixels": 2,
+      "lat": 28.45747,
+      "lon": 7.51876,
+      "frp_max": 2.3,
+      "n_pixels": 1,
       "statut": "PERMANENT",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
@@ -1172,13 +904,25 @@
       "mtg": null
     },
     {
-      "lat": 29.25875,
-      "lon": 6.49335,
-      "frp_max": 1.2,
-      "n_pixels": 2,
+      "lat": 28.46812,
+      "lon": 7.50713,
+      "frp_max": 2.1,
+      "n_pixels": 1,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 31.39642,
+      "lon": 6.93455,
+      "frp_max": 2.1,
+      "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
@@ -1186,70 +930,42 @@
       "mtg": null
     },
     {
-      "lat": 36.5905,
-      "lon": 10.31847,
-      "frp_max": 1.4,
+      "lat": 33.12703,
+      "lon": 3.31785,
+      "frp_max": 1.0,
       "n_pixels": 2,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0210",
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
     {
-      "lat": 28.97392,
-      "lon": 10.04012,
+      "lat": 34.97961,
+      "lon": 5.71604,
       "frp_max": 1.9,
       "n_pixels": 1,
       "statut": "PERMANENT",
       "capteurs": [
         "VIIRS_NOAA20_NRT"
       ],
-      "derniere_detection": "2026-12-13 0132",
+      "derniere_detection": "2026-12-13 1250",
       "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
-      "lat": 33.36317,
-      "lon": 8.54742,
-      "frp_max": 1.1,
-      "n_pixels": 2,
+      "lat": 36.74979,
+      "lon": 3.08182,
+      "frp_max": 1.9,
+      "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 26.4344,
-      "lon": 11.84976,
-      "frp_max": 1.0,
-      "n_pixels": 2,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 28.73545,
-      "lon": 9.78966,
-      "frp_max": 1.8,
-      "n_pixels": 1,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
@@ -1266,29 +982,16 @@
       "mtg": null
     },
     {
-      "lat": 28.82186,
-      "lon": 9.90802,
+      "lat": 32.40353,
+      "lon": 4.00573,
       "frp_max": 1.6,
       "n_pixels": 1,
-      "statut": "PERMANENT",
+      "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 31.80645,
-      "lon": 5.99472,
-      "frp_max": 1.6,
-      "n_pixels": 1,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "NON_EVALUEE",
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "MOYENNE",
       "mtg": null
     },
     {
@@ -1305,15 +1008,15 @@
       "mtg": null
     },
     {
-      "lat": 34.43861,
-      "lon": 2.05748,
-      "frp_max": 1.5,
+      "lat": 35.81234,
+      "lon": -0.26868,
+      "frp_max": 1.6,
       "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0130",
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -1331,28 +1034,41 @@
       "mtg": null
     },
     {
-      "lat": 36.63156,
-      "lon": 3.23303,
-      "frp_max": 1.4,
+      "lat": 28.47483,
+      "lon": 7.50956,
+      "frp_max": 1.5,
       "n_pixels": 1,
-      "statut": "SUIVI",
+      "statut": "PERMANENT",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0130",
-      "confiance": "MOYENNE",
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
-      "lat": 26.90554,
-      "lon": 0.08972,
+      "lat": 32.44415,
+      "lon": 6.62947,
+      "frp_max": 1.5,
+      "n_pixels": 1,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 36.59177,
+      "lon": 10.31947,
       "frp_max": 1.4,
       "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0132",
+      "derniere_detection": "2026-12-13 0210",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -1370,55 +1086,54 @@
       "mtg": null
     },
     {
-      "lat": 35.71014,
-      "lon": 4.47629,
-      "frp_max": 1.2,
+      "lat": 35.4577,
+      "lon": -0.39638,
+      "frp_max": 1.4,
       "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0130",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.51093,
-      "lon": 7.2857,
-      "frp_max": 1.2,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.39092,
-      "lon": 10.60394,
-      "frp_max": 1.2,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 25.76534,
-      "lon": 2.85515,
-      "frp_max": 0.6,
-      "n_pixels": 2,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0215",
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 30.87345,
+      "lon": 5.64581,
+      "frp_max": 1.3,
+      "n_pixels": 1,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 32.35572,
+      "lon": 6.97687,
+      "frp_max": 1.3,
+      "n_pixels": 1,
+      "statut": "PERMANENT",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
+      "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 29.25969,
+      "lon": 6.49405,
+      "frp_max": 1.2,
+      "n_pixels": 1,
+      "statut": "SUIVI",
+      "capteurs": [
+        "VIIRS_NOAA21_NRT"
+      ],
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -1436,106 +1151,15 @@
       "mtg": null
     },
     {
-      "lat": 35.09751,
-      "lon": 5.64555,
-      "frp_max": 1.1,
-      "n_pixels": 1,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0130",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 36.59705,
-      "lon": 2.87749,
-      "frp_max": 1.1,
-      "n_pixels": 1,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0130",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 28.92071,
-      "lon": 9.74762,
+      "lat": 31.67641,
+      "lon": 6.24429,
       "frp_max": 1.1,
       "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 29.10877,
-      "lon": 9.66662,
-      "frp_max": 1.1,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 30.25403,
-      "lon": 8.08471,
-      "frp_max": 1.1,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.84731,
-      "lon": 5.05269,
-      "frp_max": 1.1,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 32.93434,
-      "lon": 3.22153,
-      "frp_max": 1.1,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 33.86871,
-      "lon": 1.76459,
-      "frp_max": 1.1,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -1553,54 +1177,15 @@
       "mtg": null
     },
     {
-      "lat": 28.19095,
-      "lon": 9.80455,
-      "frp_max": 1.0,
+      "lat": 33.3616,
+      "lon": 8.5492,
+      "frp_max": 1.1,
       "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 30.96588,
-      "lon": 8.45062,
-      "frp_max": 1.0,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 33.87502,
-      "lon": 9.99136,
-      "frp_max": 0.9,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0130",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 27.41045,
-      "lon": 8.83562,
-      "frp_max": 0.9,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -1615,19 +1200,6 @@
       ],
       "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.86812,
-      "lon": 9.93687,
-      "frp_max": 0.8,
-      "n_pixels": 1,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "NON_EVALUEE",
       "mtg": null
     },
     {
@@ -1657,197 +1229,28 @@
       "mtg": null
     },
     {
-      "lat": 36.15935,
-      "lon": 10.2828,
-      "frp_max": 0.7,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0130",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 30.82291,
-      "lon": 8.02849,
-      "frp_max": 0.7,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.75514,
-      "lon": 6.14222,
-      "frp_max": 0.7,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.85051,
-      "lon": 6.03763,
-      "frp_max": 0.7,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 32.94758,
-      "lon": 3.22873,
-      "frp_max": 0.7,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 35.56824,
-      "lon": -0.94212,
+      "lat": 33.14204,
+      "lon": 3.36561,
       "frp_max": 0.6,
       "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0130",
+      "derniere_detection": "2026-12-13 0213",
       "confiance": "MOYENNE",
       "mtg": null
     },
     {
-      "lat": 31.6335,
-      "lon": 5.98806,
+      "lat": 25.76515,
+      "lon": 2.8559,
       "frp_max": 0.6,
       "n_pixels": 1,
       "statut": "SUIVI",
       "capteurs": [
-        "VIIRS_NOAA20_NRT"
+        "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 32.94881,
-      "lon": 3.21961,
-      "frp_max": 0.6,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 26.03411,
-      "lon": 11.97888,
-      "frp_max": 0.5,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 27.14918,
-      "lon": 8.80427,
-      "frp_max": 0.5,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 30.4767,
-      "lon": 6.47224,
-      "frp_max": 0.5,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 30.66525,
-      "lon": 8.10431,
-      "frp_max": 0.5,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.00957,
-      "lon": 8.16994,
-      "frp_max": 0.5,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.67828,
-      "lon": 6.04767,
-      "frp_max": 0.5,
-      "n_pixels": 1,
-      "statut": "PERMANENT",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "NON_EVALUEE",
-      "mtg": null
-    },
-    {
-      "lat": 32.29945,
-      "lon": 7.04775,
-      "frp_max": 0.5,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
+      "derniere_detection": "2026-12-13 0215",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -1861,58 +1264,6 @@
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2026-12-13 0213",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 36.14143,
-      "lon": 2.92622,
-      "frp_max": 0.4,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0130",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.68907,
-      "lon": 5.80935,
-      "frp_max": 0.4,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 28.6362,
-      "lon": 7.53352,
-      "frp_max": 0.3,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
-      "confiance": "MOYENNE",
-      "mtg": null
-    },
-    {
-      "lat": 31.63384,
-      "lon": 5.77253,
-      "frp_max": 0.3,
-      "n_pixels": 1,
-      "statut": "SUIVI",
-      "capteurs": [
-        "VIIRS_NOAA20_NRT"
-      ],
-      "derniere_detection": "2026-12-13 0132",
       "confiance": "MOYENNE",
       "mtg": null
     }
