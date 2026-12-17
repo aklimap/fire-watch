@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:00:50+00:00",
+  "updated": "2026-12-17T21:21:02+00:00",
   "events": [
     {
       "lat": 31.66389,
@@ -827,8 +827,12 @@
       ],
       "last_acq": "2026-12-17 1218",
       "status": "SUIVI",
-      "confiance": "MOYENNE",
-      "mtg": null
+      "mtg": {
+        "n_trames": 1,
+        "duree_min": 0,
+        "statut": "EN_ATTENTE"
+      },
+      "confiance": "MOYENNE"
     },
     {
       "lat": 32.44409,

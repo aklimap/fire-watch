@@ -1,6 +1,6 @@
 {
   "source": "FIRMS",
-  "mis_a_jour": "2026-12-17T21:00:50+00:00",
+  "mis_a_jour": "2026-12-17T21:21:02+00:00",
   "nombre": 131,
   "capteurs_interroges": 4,
   "capteurs_total": 4,
@@ -777,7 +777,11 @@
       ],
       "derniere_detection": "2026-12-17 1218",
       "confiance": "MOYENNE",
-      "mtg": null
+      "mtg": {
+        "n_trames": 1,
+        "duree_min": 0,
+        "statut": "EN_ATTENTE"
+      }
     },
     {
       "lat": 32.44409,
