@@ -1,7 +1,7 @@
 {
   "source": "FIRMS",
-  "mis_a_jour": "2027-01-01T16:01:04+00:00",
-  "nombre": 126,
+  "mis_a_jour": "2027-01-01T16:17:45+00:00",
+  "nombre": 129,
   "capteurs_interroges": 4,
   "capteurs_total": 4,
   "collecte": "OK",
@@ -35,16 +35,17 @@
       "mtg": null
     },
     {
-      "lat": 31.05667,
-      "lon": 8.03175,
+      "lat": 31.05576,
+      "lon": 8.03171,
       "frp_max": 12.5,
-      "n_pixels": 8,
+      "n_pixels": 9,
       "statut": "PERMANENT",
       "capteurs": [
+        "MODIS_NRT",
         "VIIRS_NOAA20_NRT",
         "VIIRS_NOAA21_NRT"
       ],
-      "derniere_detection": "2027-01-01 1233",
+      "derniere_detection": "2027-01-01 1509",
       "confiance": "NON_EVALUEE",
       "mtg": null
     },
@@ -258,6 +259,19 @@
       "mtg": null
     },
     {
+      "lat": 30.36193,
+      "lon": 6.35452,
+      "frp_max": 17.0,
+      "n_pixels": 1,
+      "statut": "NOUVEAU",
+      "capteurs": [
+        "MODIS_NRT"
+      ],
+      "derniere_detection": "2027-01-01 1509",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
       "lat": 31.85003,
       "lon": 6.04834,
       "frp_max": 5.5,
@@ -268,6 +282,19 @@
         "VIIRS_NOAA21_NRT"
       ],
       "derniere_detection": "2027-01-01 1153",
+      "confiance": "MOYENNE",
+      "mtg": null
+    },
+    {
+      "lat": 30.36345,
+      "lon": 6.36457,
+      "frp_max": 16.1,
+      "n_pixels": 1,
+      "statut": "NOUVEAU",
+      "capteurs": [
+        "MODIS_NRT"
+      ],
+      "derniere_detection": "2027-01-01 1509",
       "confiance": "MOYENNE",
       "mtg": null
     },
@@ -290,7 +317,7 @@
       "lon": -3.57228,
       "frp_max": 8.2,
       "n_pixels": 2,
-      "statut": "NOUVEAU",
+      "statut": "SUIVI",
       "capteurs": [
         "VIIRS_NOAA21_NRT"
       ],
@@ -436,6 +463,19 @@
       ],
       "derniere_detection": "2027-01-01 0217",
       "confiance": "NON_EVALUEE",
+      "mtg": null
+    },
+    {
+      "lat": 36.01616,
+      "lon": 4.75373,
+      "frp_max": 8.7,
+      "n_pixels": 1,
+      "statut": "NOUVEAU",
+      "capteurs": [
+        "MODIS_NRT"
+      ],
+      "derniere_detection": "2027-01-01 1511",
+      "confiance": "MOYENNE",
       "mtg": null
     },
     {
